@@ -1,0 +1,254 @@
+{
+  "cookies": [
+    {
+      "name": "session-id",
+      "value": "358-7639766-5540937",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737362,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "i18n-prefs",
+      "value": "JPY",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737793,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "lc-acbjp",
+      "value": "en_US",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737858,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ubid-acbjp",
+      "value": "358-6957930-9145565",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737521,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "id_pkel",
+      "value": "n1",
+      "domain": "www.amazon.co.jp",
+      "path": "/",
+      "expires": 1780728607,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "id_pk",
+      "value": "eyJuIjoiMSIsImNjIjoiMSJ9",
+      "domain": "www.amazon.co.jp",
+      "path": "/",
+      "expires": 1780728607,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "csm-hit",
+      "value": "tb:s-VBTF7A64V24ZZ4XE1W19|1780727707689&t:1780727707759&adb:adblk_no",
+      "domain": "www.amazon.co.jp",
+      "path": "/",
+      "expires": 1810967707,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "x-acbjp",
+      "value": "7xudPTuO6qvloha0jU9Tnz4Ofy9SOJR62m9ZAMqQ38QWVMEFbIWNCYUcWMmNfuab",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737722,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "at-acbjp",
+      "value": "Atza|gQDNC14gAQEBAeyWM6F-hF9fVWw8gx_qTTJj7WvZ7v2xQ_bqItjlk1YDdexQMKByD0ygVCRogU67WrXr4m9CbTwxdx-1tcwWKNQVb2ySyoAslSzDFF15ot4a0hkMSRY7_IT4DN3zBjq2QCZEir2ygCVxtc_emjBooa2Agtw5tEE0fmCX-s9Vk6PU3EvrrzGoj2W_xKabu4OxHRdfVTWzEUBoetM8eq3Jo0tmDxLx1_cF90mzVuzLvdlOAuxaYDOtnh_QInOAKVgHjegjSLtnNMCOqfcTE92lz9ElstmiL_y32yIEi8JwGVuVn5yC-TbUzXpfXaxpIHXT_LRawUfwoW1LHIFUgkASgYJx5e9OF6zkinPyeMJ05poCKAEuuI1KKAFbfOjpo41muZ1o61rSqDLjUcRDroaPj3JppgivARN8EezKHDs2",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.291305,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sess-at-acbjp",
+      "value": "WwK17EXLtYo3eywRIX1Y+Ly9BkMEaAexzynFfwCAsDo=",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.291391,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session-token",
+      "value": "\"ZYZFOj4oqUMWfiw8nxxrKhIYZhfHiF9FAYLiLZDMtVu2WahNB7YcE85ugJsbjdWzzIMo93mGhS6G4Y6+hMdhv/dcH1hCcSHlKcP3gKqeBcQhIsKg4cwJJxuPXWKSr/aFB1EN8XbIKwbzXgfxX9GvISMzHCQao1A4IYn6iAJJ5hr2Wq4CwMSPCJ6DB4zQIJbUvc4UDjCtMsCcYcz3ATRWRKxx07/esQAH9a36vgs9CEUfaOGx2IlBdA==\"",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737593,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session-id-time",
+      "value": "2082787201l",
+      "domain": ".amazon.co.jp",
+      "path": "/",
+      "expires": 1812263717.737657,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csm-hit",
+      "value": "tb:XN7TAEJ87ZGNZGZ7JJQ5+s-AEKT8T5V1WKGBKFB0MYV|1780727722026&t:1780727722026&adb:adblk_no",
+      "domain": "read.amazon.co.jp",
+      "path": "/",
+      "expires": 1810967722,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://read.amazon.co.jp",
+      "localStorage": [
+        {
+          "name": "deleted_samples",
+          "value": "{}"
+        },
+        {
+          "name": "notebook_breadcrumbs",
+          "value": "[]"
+        },
+        {
+          "name": "csm-bf",
+          "value": "[\"AEKT8T5V1WKGBKFB0MYV\",\"XN7TAEJ87ZGNZGZ7JJQ5\"]"
+        },
+        {
+          "name": "last_view_type",
+          "value": "cover"
+        },
+        {
+          "name": "csm:adb",
+          "value": "adblk_no"
+        },
+        {
+          "name": "csa-ctoken-AEKT8T5V1WKGBKFB0MYV",
+          "value": "1780731318066"
+        },
+        {
+          "name": "originType",
+          "value": "null"
+        },
+        {
+          "name": "resourceType",
+          "value": "null"
+        },
+        {
+          "name": "csa-ctoken-XN7TAEJ87ZGNZGZ7JJQ5",
+          "value": "1780731264974"
+        },
+        {
+          "name": "last_series_items_sort_type",
+          "value": "position_asc"
+        },
+        {
+          "name": "csa-tabbed-browsing",
+          "value": "{\"lastActive\":{\"visible\":true,\"pid\":\"dyzz1t-9qin83-api3gp-270v1a\",\"tid\":\"5dn1dm-rwop3b-ykahno-41x44g\",\"ent\":{\"rid\":\"AEKT8T5V1WKGBKFB0MYV\",\"ety\":\"KindleWebLibrary\",\"esty\":\"Library\"}},\"lastInteraction\":{\"id\":\"47x4kr-qbng5i-e3c5kz-csho5r\",\"used\":false},\"time\":1780727718067,\"initialized\":true}"
+        },
+        {
+          "name": "tabView",
+          "value": "all"
+        },
+        {
+          "name": "collection",
+          "value": "null"
+        },
+        {
+          "name": "localStatus",
+          "value": "null"
+        },
+        {
+          "name": "csm-hit",
+          "value": "tb:XN7TAEJ87ZGNZGZ7JJQ5+s-AEKT8T5V1WKGBKFB0MYV|1780727722026&t:1780727722026&adb:adblk_no"
+        },
+        {
+          "name": "last_sort_type",
+          "value": "recency"
+        },
+        {
+          "name": "japanese_vertical_reading_popover_displayed",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.amazon.co.jp",
+      "localStorage": [
+        {
+          "name": "csa-tabbed-browsing",
+          "value": "{\"lastActive\":{\"visible\":false,\"pid\":\"z9dp53-iw4aux-3kwe3f-5gmecm\",\"tid\":\"9n5wg7-3x6jw0-t8drjo-ye678q\",\"ent\":{\"rid\":\"VBTF7A64V24ZZ4XE1W19\",\"ety\":\"AuthenticationPortal\",\"esty\":\"SignInPwdCollect\"}},\"lastInteraction\":{\"id\":\"o16pt4-oth8q4-rx3fmc-mpnvhl\",\"used\":true},\"time\":1780727707764,\"initialized\":true}"
+        },
+        {
+          "name": "csm-bf",
+          "value": "[\"VBTF7A64V24ZZ4XE1W19\",\"Z6NMASZW6NPNXF24QK5A\",\"04W32BHDWARPNWQ6KBGV\",\"XGXEPJJMNNECQYZFKBM9\"]"
+        },
+        {
+          "name": "a-font-class",
+          "value": "a-ember a-ember-1-0-0 a-ember-modern-display a-ember-modern-display-1-0-0 a-ember-modern-text a-ember-modern-text-1-0-0"
+        },
+        {
+          "name": "csa-ctoken-Z6NMASZW6NPNXF24QK5A",
+          "value": "1780731281538"
+        },
+        {
+          "name": "csa-ctoken-XGXEPJJMNNECQYZFKBM9",
+          "value": "1780731266527"
+        },
+        {
+          "name": "csm:adb",
+          "value": "adblk_no"
+        },
+        {
+          "name": "amznfbgid",
+          "value": "X44-1984242-7081086:1780727668"
+        },
+        {
+          "name": "csm-hit",
+          "value": "tb:s-VBTF7A64V24ZZ4XE1W19|1780727707689&t:1780727707759&adb:adblk_no"
+        },
+        {
+          "name": "csa-ctoken-VBTF7A64V24ZZ4XE1W19",
+          "value": "1780731307763"
+        },
+        {
+          "name": "csa-ctoken-04W32BHDWARPNWQ6KBGV",
+          "value": "1780731278227"
+        }
+      ]
+    }
+  ]
+}
